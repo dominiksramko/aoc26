@@ -1,0 +1,10 @@
+languages to use:
+csharp
+php
+javascript
+golang
+python
+
+the steps:
+build a bash script that gives me an answer for each day from each language?
+no ai in any step, no setting up environment, bash scripts, no help at all. everything manually.
