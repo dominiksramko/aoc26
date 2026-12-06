@@ -12,7 +12,6 @@ for D in $(find /solutions -mindepth 1 -maxdepth 1 -type d); do
     cd $D
     echo "=====DAY $day====="
     for language in "${!languages[@]}"; do
-
         filename="$D/$day.$language"
         basename="${filename%.*}"
         command="${languages[$language]//_basename_/$basename}"
